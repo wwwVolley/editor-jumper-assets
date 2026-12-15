@@ -18,6 +18,6 @@ Editor Jumper 是面向 DevEco Studio、IntelliJ IDEA、Android Studio 及其他
 - **全部文档入口**：[文档中心](README.md)
 - **完整使用说明（中文）**：[EDITOR-JUMPER-USAGE-ZH.md](EDITOR-JUMPER-USAGE-ZH.md)
 - **Usage guide (English)**：[EDITOR-JUMPER-USAGE-EN.md](EDITOR-JUMPER-USAGE-EN.md)
-- **从源码构建 / 调试**：[插件仓库 README](https://github.com/wwwVolley/editor-jumper/blob/main/README.md)
-- **版本变更**：[CHANGELOG](https://github.com/wwwVolley/editor-jumper/blob/main/CHANGELOG.md)
+- **English readme**：[EDITOR-JUMPER-README-EN.md](EDITOR-JUMPER-README-EN.md)
+- **版本变更**：[EDITOR-JUMPER-CHANGELOG.md](EDITOR-JUMPER-CHANGELOG.md)
 - **许可协议**：[EDITOR-JUMPER-LICENSE.md](EDITOR-JUMPER-LICENSE.md)

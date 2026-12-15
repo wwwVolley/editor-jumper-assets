@@ -161,8 +161,8 @@ Until an application is picked, the Custom slot is hidden from selection lists, 
 
 ## 10. Build and Debug from Source
 
-See [README.md](https://github.com/wwwVolley/editor-jumper/blob/main/README.md) in the plugin repository for build and local debugging instructions.
+Build and local debugging notes are developer documentation and are not published with the user documentation; this guide keeps only user-facing content.
 
 ## 11. Release Notes
 
-See [CHANGELOG.md](https://github.com/wwwVolley/editor-jumper/blob/main/CHANGELOG.md).
+See [EDITOR-JUMPER-CHANGELOG.md](EDITOR-JUMPER-CHANGELOG.md).

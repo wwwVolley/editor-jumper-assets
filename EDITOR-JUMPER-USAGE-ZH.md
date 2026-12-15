@@ -163,8 +163,8 @@ Codex 和 Claude 默认把项目目录传给 CLI（打开项目），可按需�
 
 ## 10. 从源码构建 / 调试
 
-构建与本地调试方式见项目仓库 [README.md](https://github.com/wwwVolley/editor-jumper/blob/main/README.md)。
+从源码构建与本地调试的说明属于开发文档，不随用户文档公开；这里只保留面向使用者的内容。
 
 ## 11. 发布记录
 
-各版本变更见 [CHANGELOG.md](https://github.com/wwwVolley/editor-jumper/blob/main/CHANGELOG.md)。
+各版本变更见 [EDITOR-JUMPER-CHANGELOG.md](EDITOR-JUMPER-CHANGELOG.md)。
